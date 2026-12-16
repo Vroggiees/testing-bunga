@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday 🌷</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="confetti"></canvas>
+
+  <main class="wrap">
+    <header class="judul">
+      <p class="kecil">Untuk seseorang yang paling istimewa</p>
+      <h1>Happy Birthday</h1>
+      <h2 id="nama"></h2>
+    </header>
+
+    <!-- Bunga -->
+    <div id="bunga" class="bunga" role="button" tabindex="0" aria-label="Sentuh bunga untuk mekar">
+      <div class="batang"></div>
+      <div class="daun kiri"></div>
+      <div class="daun kanan"></div>
+      <div id="kepala" class="kepala">
+        <!-- kelopak dibuat lewat script.js -->
+        <div id="pusat" class="pusat"></div>
+      </div>
+    </div>
+
+    <p id="petunjuk" class="petunjuk">Sentuh bunganya 🌷</p>
+
+    <!-- Pesan romantis (muncul setelah bunga mekar) -->
+    <section id="pesan" class="pesan">
+      <p id="typing" class="typing"></p>
+      <div id="kata" class="kata"></div>
+      <p class="dari">Dengan sepenuh hati,<br /><strong id="pengirim"></strong> 💌</p>
+      <div class="aksi">
+        <button id="btnConfetti" class="btn">🌸 Hujan Konfeti Lagi</button>
+        <button id="btnUlang" class="btn btn-outline">↩ Tutup Bunga</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
