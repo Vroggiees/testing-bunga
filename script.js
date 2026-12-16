@@ -4,7 +4,7 @@
 const CONFIG = {
   nama: "Sayang",              // nama yang berulang tahun
   pengirim: "Namamu",          // nama kamu
-  foto: "foto.jpg",            // nama file foto (taruh di folder yang sama)
+  foto: "test.jpg",            // nama file foto (taruh di folder yang sama)
 
   pesanUtama:
     "Di antara jutaan bunga di dunia ini, kamulah yang paling indah di hatiku. " +
